@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exact Logo + Staggered Sag (Large Canvas)</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <style>
+    body { margin: 0; background: #ffffff; color: #111;
+           font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    #ui { position: fixed; left: 12px; top: 10px; z-index: 10;
+          background: rgba(255,255,255,0.9); padding: 6px 10px;
+          border-radius: 999px; border: 1px solid #d0d0d0;
+          display: flex; gap: 8px; align-items: center; }
+    #ui label { font-size: 12px; opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div id="ui">
+    <label>Day</label>
+    <span id="dayVal">0</span>
+  </div>
+  <script src="sketch.js"></script>
+</body>
+</html>
